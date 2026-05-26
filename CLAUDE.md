@@ -97,3 +97,10 @@ code-review-graph visualize --format svg -o /tmp/g.svg
 **Full reference**: `.claude/skills/spec-kit/reference/code-review-graph.md`
 (in the agent-framework checkout). Read it for MCP tool schemas, custom
 exclude dirs, CI integration, and upgrade procedures.
+
+## Active Technologies
+- Python 3.12 (pinned by `flake.nix` devshell) + Typer (CLI), PyYAML (spec parsing), Pillow + numpy (image work), OpenSCAD CLI (rendering engine) (001-gdtscad-compiler)
+- filesystem only — input is a `.spec.yaml` next to optional imported specs; output is a sibling `build/` directory (001-gdtscad-compiler)
+
+## Recent Changes
+- 001-gdtscad-compiler: Added Python 3.12 (pinned by `flake.nix` devshell) + Typer (CLI), PyYAML (spec parsing), Pillow + numpy (image work), OpenSCAD CLI (rendering engine)
