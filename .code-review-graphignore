@@ -1,0 +1,5 @@
+# BEGIN code-review-graph managed (from flake.nix excludeDirs)
+build/**
+test-logs/**
+.specify/cache/**
+# END code-review-graph managed
